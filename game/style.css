@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: radial-gradient(1200px 700px at 50% 30%, #17304a 0%, #0a1420 70%);
+  font-family: Georgia, "Times New Roman", serif; color: #f1f4ec;
+}
+#app { width: min(1152px, 98vw); }
+canvas {
+  width: 100%; height: auto; display: block; border-radius: 14px;
+  border: 2px solid #2b4a63; box-shadow: 0 24px 70px rgba(0,0,0,.55);
+  background: #101b2b; cursor: pointer;
+}
+#hint { text-align: center; color: #9fb3c8; font-size: 15px; margin: 10px 0 4px; }
+#hint b { color: #f5c76b; }
